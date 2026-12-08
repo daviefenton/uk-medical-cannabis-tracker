@@ -1,6 +1,101 @@
 {
  "items": [
   {
+   "id": "n-045eb476d8ae",
+   "title": "Tilray will supply more than half a metric ton of medical cannabis to Italian hospitals",
+   "url": "https://www.newsweed.fr/en/tilray-will-supply-more-than-half-a-metric-ton-of-medical-cannabis-to-italian-hospitals/",
+   "source": "Newsweed (Europe)",
+   "published": "2026-12-08T15:08:11.000Z",
+   "firstSeen": "2026-12-08T18:23:02.793Z",
+   "summary": "Tilray won four of the six lots in a tender issued by the Tuscany Regional Health Authority. Announced on December 8, 2026, this contract stipulates that the company’s Italian subsidiary, Tilray Medical Italia, will supply cannabis flowers and oil to hospitals and healthcare faci",
+   "tags": [
+    "medical"
+   ]
+  },
+  {
+   "id": "n-dfa1b36629b4",
+   "title": "National Hemp Association Welcomes Landmark Industrial Hemp Reforms in 2026 Farm Bill",
+   "url": "https://www.cannabisbusinesstimes.com/hemp/news/16580622/national-hemp-association-welcomes-landmark-industrial-hemp-reforms-in-2026-farm-bill",
+   "source": "Cannabis Business Times",
+   "published": "2026-12-08T15:04:39.000Z",
+   "firstSeen": "2026-12-08T18:23:02.793Z",
+   "summary": "The hemp advocacy organization is also calling on Congress to address the Dec. 11 deadline for hemp-derived cannabinoid products.",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "n-9e91d618b3a6",
+   "title": "The Problem With ‘Just Surrender’ in Psychedelic Spaces",
+   "url": "https://hightimes.com/psychedelics/problem-with-surrender-in-psychedelic-spaces/?utm_source=rss&utm_medium=rss&utm_campaign=problem-with-surrender-in-psychedelic-spaces",
+   "source": "High Times",
+   "published": "2026-12-08T13:40:00.000Z",
+   "firstSeen": "2026-12-08T18:23:02.793Z",
+   "summary": "Psychedelic culture encourages surrender. But when does letting go become giving up control to a guide? A look at power, consent, and vulnerability. <p>The post The Problem With ‘Just Surrender’ in Psychedelic Spaces first appeared on High Times .</p>",
+   "tags": []
+  },
+  {
+   "id": "n-a7fcc4b3d932",
+   "title": "Why state protections won’t save hemp THC from the federal crackdown",
+   "url": "https://mjbizdaily.com/news/why-state-protections-wont-save-hemp-thc-from-the-federal-crackdown/619498/",
+   "source": "MJBizDaily",
+   "published": "2026-12-08T11:30:01.000Z",
+   "firstSeen": "2026-12-08T18:23:02.793Z",
+   "summary": "Minnesota is one of a handful of states to explicitly allow hemp THC sales alongside regulated marijuana. But most merchants are still headed for the exits. Why state protections won’t save hemp THC from the federal crackdown is a post from: MJBizDaily: Financial, Legal & Cannabu",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "n-acc4e7791396",
+   "title": "Germany's Flower Cut Saves Little, Patients Pay the Price",
+   "url": "https://businessofcannabis.com/germanys-flower-cut-saves-little-patients-pay-the-price/",
+   "source": "Business of Cannabis",
+   "published": "2026-12-08T10:25:36.000Z",
+   "firstSeen": "2026-12-08T18:23:02.793Z",
+   "summary": "Germany's statutory health insurers no longer pay for medical cannabis flower. The promised savings amount to 0.04 per cent of insurers' spending",
+   "tags": [
+    "medical"
+   ]
+  },
+  {
+   "id": "n-af974d7ecf2e",
+   "title": "How Patients in Poland Access Medical Cannabis, and What UK Patients Can Learn",
+   "url": "https://cannabishealthnews.co.uk/2026/12/08/how-patients-in-poland-access-medical-cannabis-and-what-uk-patients-can-learn/",
+   "source": "Cannabis Health News",
+   "published": "2026-12-08T10:00:00.000Z",
+   "firstSeen": "2026-12-08T18:23:02.793Z",
+   "summary": "Medical cannabis is getting cheaper in Poland, but is it getting easier for patients to get hold of? Cannabis Health explores how patient access has changed since restrictions on online prescribing were introduced and what the UK can learn.",
+   "tags": [
+    "uk",
+    "medical"
+   ]
+  },
+  {
+   "id": "n-b12e68028e53",
+   "title": "Turkey Is Targeting the Global Medical Cannabis Market",
+   "url": "https://www.newsweed.fr/en/turkeys-global-medical-cannabis-market/",
+   "source": "Newsweed (Europe)",
+   "published": "2026-12-08T09:38:30.000Z",
+   "firstSeen": "2026-12-08T18:23:02.793Z",
+   "summary": "Turkey is now laying the groundwork for a medical cannabis industry capable of competing in international markets. Drawing on its agricultural expertise and pharmaceutical sector, the country is gradually shifting its focus beyond industrial hemp toward the production of cannabis",
+   "tags": [
+    "medical"
+   ]
+  },
+  {
+   "id": "n-8f1061098d3e",
+   "title": "Cannabis News Today — Tuesday, 8 December 2026: Hemp ban fight intensifies as Farm Bill deal eases crop rules",
+   "url": "https://businessofcannabis.com/cannabis-news-today-tuesday-8-december-2026-hemp-ban-fight-intensifies-as-farm-b/",
+   "source": "Business of Cannabis",
+   "published": "2026-12-08T09:32:00.000Z",
+   "firstSeen": "2026-12-08T18:23:02.793Z",
+   "summary": "Congress has until Friday to decide the fate of the US hemp THC trade, and the arguments sharpened over the weekend. A negotiated Farm Bill would ease rules for hemp growers without stopping the…",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
    "id": "n-182f8bb4b3e3",
    "title": "Florida sues 6 medical marijuana companies over alleged deceptive marketing",
    "url": "https://mjbizdaily.com/news/florida-sues-6-medical-marijuana-companies-over-alleged-deceptive-marketing/619472/",
@@ -4598,95 +4693,6 @@
    "tags": [
     "regulation"
    ]
-  },
-  {
-   "id": "n-88db71668099",
-   "title": "Massachusetts cannabis repeal is state’s most expensive ballot question in midterm elections",
-   "url": "https://mjbizdaily.com/news/massachusetts-cannabis-repeal-is-states-most-expensive-ballot-question-in-midterm-elections/619036/",
-   "source": "MJBizDaily",
-   "published": "2026-11-03T22:26:27.000Z",
-   "firstSeen": "2026-11-03T23:22:10.974Z",
-   "summary": "While there are no marijuana legalization ballot initiatives in the 2026 midterm elections, cannabis is still the costliest campaign question in Massachusetts, where a repeal effort appears doomed to defeat. Massachusetts cannabis repeal is state’s most expensive ballot question ",
-   "tags": [
-    "regulation"
-   ]
-  },
-  {
-   "id": "n-110808ffe94e",
-   "title": "Jushi Holdings Receives DEA Registrations for State-Licensed Medical Cannabis Operations",
-   "url": "https://www.cannabisbusinesstimes.com/industry-headlines/news/16424191/jushi-holdings-receives-dea-registrations-for-statelicensed-medical-cannabis-operations",
-   "source": "Cannabis Business Times",
-   "published": "2026-11-03T21:32:31.000Z",
-   "firstSeen": "2026-11-03T23:22:10.974Z",
-   "summary": "The cannabis company was granted registration for certain retail facilities as part of the DEA’s initial approvals.",
-   "tags": [
-    "regulation",
-    "medical"
-   ]
-  },
-  {
-   "id": "n-f9ad4a548470",
-   "title": "Hydrofarm Eliminates $109 Million in Debt, Becoming Debt-Free",
-   "url": "https://www.cannabisbusinesstimes.com/vendor-news/news/16424178/hydrofarm-eliminates-109-million-in-debt-becoming-debtfree",
-   "source": "Cannabis Business Times",
-   "published": "2026-11-03T20:44:46.000Z",
-   "firstSeen": "2026-11-03T23:22:10.974Z",
-   "summary": "With no debt on its balance sheet, the company enters its 50th year independent and built to scale.",
-   "tags": []
-  },
-  {
-   "id": "n-9cc0b157b64d",
-   "title": "Oklahoma begins enforcing MMJ edibles packaging rules",
-   "url": "https://mjbizdaily.com/news/oklahoma-begins-enforcing-mmj-edibles-packaging-rules/619019/",
-   "source": "MJBizDaily",
-   "published": "2026-11-03T20:31:14.000Z",
-   "firstSeen": "2026-11-03T23:22:10.974Z",
-   "summary": "Regulators can fine MMJ businesses $500 per violation for edible packaging that appeals to kids, but processors say guidance is vague. Oklahoma begins enforcing MMJ edibles packaging rules is a post from: MJBizDaily: Financial, Legal & Cannabusiness news for cannabis entrepreneur",
-   "tags": [
-    "regulation"
-   ]
-  },
-  {
-   "id": "n-b637dc66ffa1",
-   "title": "LAPsyConf Heads to Chile: Latin America’s Psychedelics and Mental Health Conference Returns Nov. 18",
-   "url": "https://hightimes.com/psychedelics/lapsyconf-2026-santiago-chile/?utm_source=rss&utm_medium=rss&utm_campaign=lapsyconf-2026-santiago-chile",
-   "source": "High Times",
-   "published": "2026-11-03T19:21:39.000Z",
-   "firstSeen": "2026-11-03T23:22:10.974Z",
-   "summary": "After debuting in Buenos Aires, the Latin American Conference on Longevity, Mental Health and Consciousness lands at Universidad Adolfo Ibáñez with sessions on psilocybin, 5-MeO-DMT and traditional knowledge. Admission is free. <p>The post LAPsyConf Heads to Chile: Latin America’",
-   "tags": []
-  },
-  {
-   "id": "n-4d41a30cbe06",
-   "title": "Organigram to acquire Aurora Cannabis in $400 million deal, topping Curaleaf bid",
-   "url": "https://mjbizdaily.com/news/organigram-to-acquire-aurora-cannabis-in-400-million-deal-topping-curaleaf-bid/619023/",
-   "source": "MJBizDaily",
-   "published": "2026-11-03T19:06:21.000Z",
-   "firstSeen": "2026-11-03T23:22:10.974Z",
-   "summary": "Organigram's agreement to acquire Aurora follows Curaleaf's hostile takeover bid as consolidation pressure builds across cannabis industry. Organigram to acquire Aurora Cannabis in $400 million deal, topping Curaleaf bid is a post from: MJBizDaily: Financial, Legal & Cannabusines",
-   "tags": [
-    "regulation"
-   ]
-  },
-  {
-   "id": "n-42c731357c5a",
-   "title": "Jack Herer’s Legacy Comes to New York, But His Son Isn’t Chasing the Green Rush",
-   "url": "https://hightimes.com/products/dan-herer-jack-herer-legacy-new-york-cannabis/?utm_source=rss&utm_medium=rss&utm_campaign=dan-herer-jack-herer-legacy-new-york-cannabis",
-   "source": "High Times",
-   "published": "2026-11-03T18:53:55.000Z",
-   "firstSeen": "2026-11-03T23:22:10.974Z",
-   "summary": "Dan Herer brings his father's cannabis legacy to New York, teaming with legacy growers to prove the Jack Herer name still stands for something. <p>The post Jack Herer’s Legacy Comes to New York, But His Son Isn’t Chasing the Green Rush first appeared on High Times .</p>",
-   "tags": []
-  },
-  {
-   "id": "n-34e5ca107a03",
-   "title": "Organigram is set to acquire Aurora for 360 million euros",
-   "url": "https://www.newsweed.fr/en/organizational-chart-aurora-acquisition-360-million-euros/",
-   "source": "Newsweed (Europe)",
-   "published": "2026-11-03T17:17:59.000Z",
-   "firstSeen": "2026-11-04T06:20:16.555Z",
-   "summary": "Curaleaf’s bluff didn’t hold up. Organigram announced that it has reached an agreement to acquire Aurora in a deal valued at approximately 561 million Canadian dollars (360 million euros), which could create one of the largest international companies in the cannabis industry. The",
-   "tags": []
   }
  ]
 }
