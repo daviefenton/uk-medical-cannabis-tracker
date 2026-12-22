@@ -1,6 +1,42 @@
 {
  "items": [
   {
+   "id": "n-388d4d587752",
+   "title": "Germany's 201-tonne import boom exposes cannabis's working-capital bottleneck",
+   "url": "https://businessofcannabis.com/underground-overground-every-which-way/",
+   "source": "Business of Cannabis",
+   "published": "2026-12-22T15:45:40.000Z",
+   "firstSeen": "2026-12-22T23:04:57.550Z",
+   "summary": "Germany imported 201 tonnes of medical cannabis flower in 2025, up 176%, and almost none of the profit stayed with the farmers who grew it.",
+   "tags": [
+    "medical"
+   ]
+  },
+  {
+   "id": "n-656f51916277",
+   "title": "Cilicon introduces DeliFlow® pro and DeliFlow® 2.0 pro for postless vape hardware at MJBizCon 2026",
+   "url": "https://mjbizdaily.com/sponsored/cilicon-introduces-deliflow-pro-and-deliflow-2-0-pro-for-postless-vape-hardware-at-mjbizcon-2026/619724/",
+   "source": "MJBizDaily",
+   "published": "2026-12-22T14:54:37.000Z",
+   "firstSeen": "2026-12-22T23:04:57.550Z",
+   "summary": "At MJBizCon 2026 in Las Vegas, Cilicon introduced two new ceramic heating platforms for postless cannabis vape hardware: DeliFlow® Pro and DeliFlow® 2.0 Pro. The launch builds on Cilicon’s original DeliFlow® technology, which powered more than 70 million units sold within two yea",
+   "tags": [
+    "launch"
+   ]
+  },
+  {
+   "id": "n-f1584c31b2ea",
+   "title": "CBD Flowers: A Uniform 20% VAT Rate in 2027—What Are the Implications for the Industry and Ongoing Legal Disputes?",
+   "url": "https://www.newsweed.fr/en/cbd-flowers-20-vat/",
+   "source": "Newsweed (Europe)",
+   "published": "2026-12-22T14:00:18.000Z",
+   "firstSeen": "2026-12-22T23:04:57.550Z",
+   "summary": "The 2027 budget bill (PLF) calls for standardizing the VAT rate applicable to CBD flowers at 20 percent, regardless of their commercial use. Supported by several trade organizations in the French hemp industry, this measure would put an end to the differences in tax interpretatio",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
    "id": "n-aabf11547e15",
    "title": "Saint Lucia Gives the Green Light to a Legal Cannabis Industry",
    "url": "https://www.newsweed.fr/en/saint-lucia-green-light-for-the-legal-cannabis-industry/",
@@ -157,6 +193,19 @@
    "firstSeen": "2026-12-22T00:34:14.099Z",
    "summary": "A customer used Anthropic's new Claude Duet agent to find, confirm and place an order on Bloom's online menu during Thanksgiving week, with no human browsing involved.",
    "tags": []
+  },
+  {
+   "id": "n-7b34e0d1ceea",
+   "title": "Member Spotlight: CYSIAM",
+   "url": "https://www.cicouncil.org.uk/member-spotlight-cysiam/",
+   "source": "Cannabis Industry Council",
+   "published": "2026-12-21T18:59:03.000Z",
+   "firstSeen": "2026-12-22T23:04:57.550Z",
+   "summary": "Building cyber resilience across the UK medical cannabis sector As the UK medical cannabis sector continues to grow, ensuring that organisations can protect sensitive information, manage evolving cyber threats and maintain continuity of operations is becoming increasingly importa",
+   "tags": [
+    "uk",
+    "medical"
+   ]
   },
   {
    "id": "n-b0ef9c00cd3a",
@@ -4679,50 +4728,6 @@
    "tags": [
     "uk"
    ]
-  },
-  {
-   "id": "n-05993aa36020",
-   "title": "Why Retail Is Key to Winning in Ohio’s Cannabis Market",
-   "url": "https://www.cannabisbusinesstimes.com/departments/the-last-word/news/16425632/why-retail-is-key-to-winning-in-ohios-cannabis-market",
-   "source": "Cannabis Business Times",
-   "published": "2026-11-16T08:24:00.000Z",
-   "firstSeen": "2026-11-16T21:59:58.424Z",
-   "summary": "Standard Wellness CEO Jared Maloof provides a strategic look inside Ohio’s still-emerging marketplace and offers insights for the industry’s next chapter.",
-   "tags": []
-  },
-  {
-   "id": "n-b1049841df4c",
-   "title": "A Driver on Prescribed Xanax Must Be Proven Impaired. For Cannabis Patients, a THC Blood Test Can Be Enough.",
-   "url": "https://hightimes.com/culture/cannabis-dui-thc-blood-limits-medical-patients/?utm_source=rss&utm_medium=rss&utm_campaign=cannabis-dui-thc-blood-limits-medical-patients",
-   "source": "High Times",
-   "published": "2026-11-15T16:48:20.000Z",
-   "firstSeen": "2026-11-15T18:50:23.180Z",
-   "summary": "Blood THC limits can’t tell an impaired driver from a sober daily user, and 18 states still punish THC by presence or number. Benzodiazepines, with a stronger crash signal, are prosecuted on impairment. <p>The post A Driver on Prescribed Xanax Must Be Proven Impaired. For Cannabi",
-   "tags": [
-    "medical"
-   ]
-  },
-  {
-   "id": "n-d01aee03b567",
-   "title": "From «Cannabro» to «AI Bro»: Some U.S. cannabis growers are envisioning a new future in data centers",
-   "url": "https://www.newsweed.fr/en/cannabro-aibro-growers-data-centers/",
-   "source": "Newsweed (Europe)",
-   "published": "2026-11-15T16:00:23.000Z",
-   "firstSeen": "2026-11-15T18:50:23.180Z",
-   "summary": "It isn't always easy to build a profitable business in the legal cannabis industry. With falling prices and an oversupply putting pressure on cultivation companies, some entrepreneurs are looking for their next opportunity beyond the plant itself: the’ artificial intelligence . I",
-   "tags": [
-    "regulation"
-   ]
-  },
-  {
-   "id": "n-2e87f4e281df",
-   "title": "Editor’s Letter: You Can Meet God on Saturday and Still Be an Asshole by Wednesday",
-   "url": "https://hightimes.com/culture/editors-letter-mind-expansion-issue/?utm_source=rss&utm_medium=rss&utm_campaign=editors-letter-mind-expansion-issue",
-   "source": "High Times",
-   "published": "2026-11-15T14:10:00.000Z",
-   "firstSeen": "2026-11-15T18:50:23.180Z",
-   "summary": "From our Fall/Winter 2026 print issue: Cannabis and psychedelics are usually talked about as separate worlds. We’re not sure they ever were. <p>The post Editor’s Letter: You Can Meet God on Saturday and Still Be an Asshole by Wednesday first appeared on High Times .</p>",
-   "tags": []
   }
  ]
 }
